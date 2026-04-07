@@ -1,0 +1,14 @@
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\bin\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.exe
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\bin\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.deps.json
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\bin\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.runtimeconfig.json
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\bin\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.dll
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\bin\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.pdb
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.AssemblyInfoInputs.cache
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.AssemblyInfo.cs
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.csproj.CoreCompileInputs.cache
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.dll
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\refint\SistemadeGestióndeOperacionesdeTransporte.dll
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.pdb
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\SistemadeGestióndeOperacionesdeTransporte.genruntimeconfig.cache
+C:\Users\TZERK\c#semana1\SistemadeGestióndeOperacionesdeTransporte\obj\Debug\net10.0\ref\SistemadeGestióndeOperacionesdeTransporte.dll
